@@ -73,9 +73,9 @@
     #match.stop { border-color: var(--danger); color: var(--danger); }
     #match-text { color: var(--ink); font-size: 13px; margin-top: 8px; }
     #match-from { margin-top: 2px; min-height: 15px; }
-    #scale { display: flex; align-items: center; gap: 8px; font: 10px var(--mono); }
+    #scale { display: flex; align-items: center; gap: 10px; font: 10px var(--mono); margin-top: 10px; }
     #scale .la { color: var(--a); } #scale .lb { color: var(--b); }
-    #scale .track { position: relative; width: 170px; height: 8px; border-radius: 4px; background: linear-gradient(90deg, var(--a-deep), #2a2420 45%, #2a2420 55%, var(--b-deep)); }
+    #scale .track { position: relative; flex: 1; max-width: 360px; height: 8px; border-radius: 4px; background: linear-gradient(90deg, var(--a-deep), #2a2420 45%, #2a2420 55%, var(--b-deep)); }
     #scale .mid { position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: var(--muted); }
     #scale-mark { position: absolute; top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 8px rgba(240,166,58,.6); transition: left .25s ease; }
     #scale-mark.ok { background: #6fcf6a; box-shadow: 0 0 8px rgba(111,207,106,.6); }
@@ -176,12 +176,12 @@
     <div id="match-row">
       <div class="row">
         <strong class="small" style="letter-spacing:.12em;font:500 10px var(--mono);color:var(--muted)">LEVEL</strong>
-        <div id="scale" hidden title="Where B sits against A: left, A is louder; right, B is louder (±6 dB)"><span class="la">A louder</span><div class="track"><div class="mid"></div><div id="scale-mark"></div></div><span class="lb">B louder</span></div>
         <span class="grow" style="flex:1"></span>
         <button id="live-on" title="Read the track's meter as you switch and show the level difference as it changes">Live: off</button>
         <button id="match" title="With LUNA playing, switch between A and B for about 12 seconds and measure the difference (Esc stops)">Measure</button>
         <button id="match-on" title="Turn the louder side down on the track's output trim as you switch">Auto-match: off</button>
       </div>
+      <div id="scale" hidden title="Where B sits against A: left, A is louder; right, B is louder (±6 dB)"><span class="la">A louder</span><div class="track"><div class="mid"></div><div id="scale-mark"></div></div><span class="lb">B louder</span></div>
       <div id="progress" hidden><div></div></div>
       <div id="match-text"></div>
       <div id="match-from" class="muted small"></div>
