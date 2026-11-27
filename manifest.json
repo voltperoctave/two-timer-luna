@@ -1,0 +1,20 @@
+{
+  "package_name": "Two Timer",
+  "id": "com.eventfieldaudio.twotimer.luna",
+  "title": "Two Timer",
+  "version": "1.0.0",
+  "manufacturer": "EventField Audio",
+  "description": "A/B plugins and plugin chains on a track, right in LUNA's inserts: switch instantly, compare two settings of one plugin, check their levels, run a blind test that scores your choices, then keep the winner.",
+  "categories": ["Mixing & Mastering", "Utility"],
+  "sdk_version": "3.1.2",
+  "min_luna_version": "3.1.1",
+  "engines": ["luna"],
+  "html": "index.html",
+  "icon": "assets/TwoTimerIcon.png",
+  "target": "window",
+  "floating": true,
+  "unload_on_close": true,
+  "show_with_session": false,
+  "width": 640,
+  "height": 900
+}
